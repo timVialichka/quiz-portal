@@ -145,7 +145,7 @@ document.addEventListener('DOMContentLoaded', () => {
     };
     
     // Create team buttons
-    const teamButtonsContainer = document.querySelector('#team-buttons');
+    const teamButtonsContainer = document.getElementById('team-buttons');
     teamButtonsContainer.innerHTML = '';
     
     // Add a "Skip" button to mark as used without awarding points
