@@ -9,6 +9,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const modal = document.getElementById('question-modal');
   const closeBtn = document.querySelector('.close-btn');
   const resetButton = document.getElementById('reset-button');
+  const totalsBar = document.querySelector('.totals-bar');
+  const toggleResultsButton = document.getElementById('toggle-results');
   
   // Close modal when clicking on X
   closeBtn.addEventListener('click', () => {
@@ -27,6 +29,12 @@ document.addEventListener('DOMContentLoaded', () => {
     if (confirm('Are you sure you want to reset the game? This will clear all scores and make all questions available again.')) {
       resetGame();
     }
+  });
+
+  // Show/hide results totals
+  toggleResultsButton.addEventListener('click', () => {
+    const isVisible = totalsBar.classList.toggle('is-visible');
+    toggleResultsButton.textContent = isVisible ? 'Hide Results' : 'Show Results';
   });
 
   // Fetch game data from the API
