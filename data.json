@@ -2,15 +2,15 @@
   "teams": [
     {
       "name": "Team 1",
-      "score": 400
+      "score": 0
     },
     {
       "name": "Team 2",
-      "score": 500
+      "score": 0
     },
     {
       "name": "Team 3",
-      "score": 400
+      "score": 0
     },
     {
       "name": "Team 4",
@@ -18,11 +18,11 @@
     },
     {
       "name": "Team 5",
-      "score": 600
+      "score": 0
     },
     {
       "name": "Team 6",
-      "score": 600
+      "score": 0
     }
   ],
   "categories": [
@@ -50,7 +50,7 @@
         {
           "points": 400,
           "youtubeLink": "https://www.youtube.com/watch?v=wp43OdtAAkM",
-          "used": true,
+          "used": false,
           "title": "Running Up That Hill – Kate Bush"
         },
         {
@@ -103,7 +103,7 @@
         {
           "points": 600,
           "youtubeLink": "https://www.youtube.com/watch?v=VWrhRBb-1Ig",
-          "used": true,
+          "used": false,
           "title": "Mamma Maria – Ricchi e Poveri"
         }
       ]
@@ -132,13 +132,13 @@
         {
           "points": 400,
           "youtubeLink": "https://www.youtube.com/watch?v=v--IqqusnNQ",
-          "used": true,
+          "used": false,
           "title": "David Bowie – Life on Mars?"
         },
         {
           "points": 500,
           "youtubeLink": "https://www.youtube.com/watch?v=Yam5uK6e-bQ",
-          "used": true,
+          "used": false,
           "title": "The Cranberries – Dreams"
         },
         {
@@ -155,7 +155,7 @@
         {
           "points": 100,
           "youtubeLink": "https://www.youtube.com/watch?v=VYOjWnS4cMY",
-          "used": true,
+          "used": false,
           "title": "This Is America – Childish Gambino"
         },
         {
@@ -173,19 +173,19 @@
         {
           "points": 400,
           "youtubeLink": "https://www.youtube.com/watch?v=bQAAoQTV5g0",
-          "used": true,
+          "used": false,
           "title": "Госці – Крамбамбуля"
         },
         {
           "points": 500,
           "youtubeLink": "https://www.youtube.com/watch?v=vt1Pwfnh5pc",
-          "used": true,
+          "used": false,
           "title": "Hurt – Johnny Cash"
         },
         {
           "points": 600,
           "youtubeLink": "https://www.youtube.com/watch?v=3mbBbFH9fAg",
-          "used": true,
+          "used": false,
           "title": "Black Hole Sun – Soundgarden"
         }
       ]
