@@ -27,125 +27,84 @@
   ],
   "categories": [
     {
-      "title": "Угадай по концовке",
+      "title": "Песня из фильма",
       "questions": [
         {
           "points": 100,
-          "youtubeLink": "https://www.youtube.com/watch?v=fJ9rUzIMcZQ",
+          "youtubeLink": "",
           "used": false,
-          "title": "Bohemian Rhapsody – Queen"
+          "title": "Do The Hippogriff"
         },
         {
           "points": 200,
-          "youtubeLink": "https://www.youtube.com/watch?v=xwtdhWltSIg",
+          "youtubeLink": "",
           "used": false,
-          "title": "Losing My Religion – R.E.M."
+          "title": "The Weather Girls (Geri Halliwell) - It's Raining Men"
         },
         {
           "points": 300,
-          "youtubeLink": "https://www.youtube.com/watch?v=1w7OgIMMRc4",
+          "youtubeLink": "",
           "used": false,
-          "title": "Sweet Child O' Mine – Guns N' Roses"
+          "title": "Moon river - Frank Sinatra"
         },
         {
           "points": 400,
-          "youtubeLink": "https://www.youtube.com/watch?v=wp43OdtAAkM",
+          "youtubeLink": "",
           "used": false,
-          "title": "Running Up That Hill – Kate Bush"
+          "title": "I say a little prayer - Aretha Franklin"
         },
         {
           "points": 500,
-          "youtubeLink": "https://www.youtube.com/watch?v=DyDfgMOUjCI",
+          "youtubeLink": "",
           "used": false,
-          "title": "Bad Guy – Billie Eilish"
+          "title": "Ain't no sunshine - Bill Withers"
         },
         {
           "points": 600,
-          "youtubeLink": "https://www.youtube.com/watch?v=0-EF60neguk",
+          "youtubeLink": "",
           "used": false,
-          "title": "Nothing Compares 2 U – Sinéad O’Connor"
+          "title": "Jump (For my love) - The Pointer Sisters"
         }
       ]
     },
     {
-      "title": "Песнь о Марии",
+      "title": "Новогоднее",
       "questions": [
         {
           "points": 100,
-          "youtubeLink": "https://www.youtube.com/watch?v=E0LAs7X5ybE",
+          "youtubeLink": "https://www.youtube.com/watch?v=BFNqBHUSzus",
           "used": false,
-          "title": "Maria – Blondie"
+          "title": "Снег идёт — Глюк’oZa"
         },
         {
           "points": 200,
-          "youtubeLink": "https://www.youtube.com/watch?v=2aYcbEfz66g",
+          "youtubeLink": "https://www.youtube.com/watch?v=JSstQVEy8M4",
           "used": false,
-          "title": "Ave Maria – Celine Dion"
+          "title": "Каляда — Песнярбы"
         },
         {
           "points": 300,
-          "youtubeLink": "https://www.youtube.com/watch?v=U7Iw8NvDp3c",
+          "youtubeLink": "https://www.youtube.com/watch?v=TFsZy9t-qDc",
           "used": false,
-          "title": "Maria Magdalena – Sandra"
+          "title": "Rockin' Around the Christmas Tree — Brenda Lee"
         },
         {
           "points": 400,
-          "youtubeLink": "https://www.youtube.com/watch?v=vgTz3HTEFvE",
+          "youtubeLink": "https://www.youtube.com/watch?v=7vvN3ISmbfM",
           "used": false,
-          "title": "Мария – Король и Шут"
+          "title": "Новогодняя — Дискотека Авария"
         },
         {
           "points": 500,
-          "youtubeLink": "https://www.youtube.com/watch?v=Vc0N5i0CqJg",
+          "youtubeLink": "https://www.youtube.com/watch?v=yN4Uu0OlmTg",
           "used": false,
-          "title": "Maria – Green Day"
+          "title": "Happy Xmas (War Is Over) — John Lennon & Yoko Ono"
         },
         {
           "points": 600,
-          "youtubeLink": "https://www.youtube.com/watch?v=VWrhRBb-1Ig",
+          "youtubeLink": "https://www.youtube.com/watch?v=94Ye-3C1FC8",
           "used": false,
-          "title": "Mamma Maria – Ricchi e Poveri"
-        }
-      ]
-    },
-    {
-      "title": "Classics",
-      "questions": [
-        {
-          "points": 100,
-          "youtubeLink": "https://www.youtube.com/watch?v=3JWTaaS7LdU",
-          "used": false,
-          "title": "Whitney Houston – I Will Always Love You"
-        },
-        {
-          "points": 200,
-          "youtubeLink": "https://www.youtube.com/watch?v=uJLu37zv_5U",
-          "used": false,
-          "title": "Верасы – Завіруха"
-        },
-        {
-          "points": 300,
-          "youtubeLink": "https://www.youtube.com/watch?v=yqpN_xkLVxc",
-          "used": false,
-          "title": "Аукцыон – Дорога"
-        },
-        {
-          "points": 400,
-          "youtubeLink": "https://www.youtube.com/watch?v=v--IqqusnNQ",
-          "used": false,
-          "title": "David Bowie – Life on Mars?"
-        },
-        {
-          "points": 500,
-          "youtubeLink": "https://www.youtube.com/watch?v=Yam5uK6e-bQ",
-          "used": false,
-          "title": "The Cranberries – Dreams"
-        },
-        {
-          "points": 600,
-          "youtubeLink": "https://www.youtube.com/watch?v=VdQY7BusJNU",
-          "used": false,
-          "title": "Cyndi Lauper – Time After Time"
+          "title": "Wonderful Christmastime — Paul McCartney"
         }
       ]
     },
@@ -154,80 +113,86 @@
       "questions": [
         {
           "points": 100,
-          "youtubeLink": "https://www.youtube.com/watch?v=VYOjWnS4cMY",
+          "youtubeLink": "https://www.youtube.com/watch?v=My2FRPA3Gf8",
           "used": false,
-          "title": "This Is America – Childish Gambino"
+          "title": "Miley Cyrus - Wrecking Ball"
         },
         {
           "points": 200,
-          "youtubeLink": "https://www.youtube.com/watch?v=F3hTW9e20dI",
+          "youtubeLink": "https://www.youtube.com/watch?v=djV11Xbc914",
           "used": false,
-          "title": "Believe – Elton John"
+          "title": "a-ha - Take On Me"
         },
         {
           "points": 300,
-          "youtubeLink": "https://www.youtube.com/watch?v=p2Rch6WvPJE",
+          "youtubeLink": "https://www.youtube.com/watch?v=sOnqjkJTMaA",
           "used": false,
-          "title": "Un-Break My Heart – Toni Braxton"
+          "title": "Michael Jackson - Thriller"
         },
         {
           "points": 400,
-          "youtubeLink": "https://www.youtube.com/watch?v=bQAAoQTV5g0",
+          "youtubeLink": "https://www.youtube.com/watch?v=vBynw9Isr28",
           "used": false,
-          "title": "Госці – Крамбамбуля"
+          "title": "Lady Gaga - Abracadabra"
         },
         {
           "points": 500,
-          "youtubeLink": "https://www.youtube.com/watch?v=vt1Pwfnh5pc",
+          "youtubeLink": "https://www.youtube.com/watch?v=qObzgUfCl28",
           "used": false,
-          "title": "Hurt – Johnny Cash"
+          "title": "Kaiser Chiefs - Ruby"
         },
         {
           "points": 600,
-          "youtubeLink": "https://www.youtube.com/watch?v=3mbBbFH9fAg",
+          "youtubeLink": "https://www.youtube.com/watch?v=ghb6eDopW8I",
           "used": false,
-          "title": "Black Hole Sun – Soundgarden"
+          "title": "Of Monsters and Men - Little Talks"
         }
       ]
     },
     {
-      "title": "Им тоже 30",
+      "title": "Billboard Year-End",
       "questions": [
         {
           "points": 100,
-          "youtubeLink": "https://www.youtube.com/watch?v=1zSqiTLcYEs",
+          "youtubeLink": "https://www.youtube.com/watch?v=nZXRV4MezEw",
           "used": false,
-          "title": "Калыханка"
+          "title": "Cher - Believe (1999)"
         },
         {
           "points": 200,
-          "youtubeLink": "https://www.youtube.com/watch?v=pAyKJAtDNCw",
+          "youtubeLink": "https://www.youtube.com/watch?v=2EwViQxSJJQ",
           "used": false,
-          "title": "Michael Jackson – You Are Not Alone"
+          "title": "Beyoncé - Irreplaceable (2007)"
         },
         {
           "points": 300,
-          "youtubeLink": "https://www.youtube.com/watch?v=bR3zDcDgVZg",
+          "youtubeLink": "https://www.youtube.com/watch?v=6Cs3Pvmmv0E",
           "used": false,
-          "title": "Валерий Меладзе – Сэра"
+          "title": "George Michael - Faith (1988)"
         },
         {
           "points": 400,
-          "youtubeLink": "https://www.youtube.com/watch?v=fPO76Jlnz6c",
+          "youtubeLink": "https://www.youtube.com/watch?v=StKVS0eI85I",
           "used": false,
-          "title": "Coolio feat. L.V. – Gangsta’s Paradise"
+          "title": "Blondie - Call me (1980)"
         },
         {
           "points": 500,
-          "youtubeLink": "https://www.youtube.com/watch?v=wBqM2ytqHY4",
+          "youtubeLink": "https://www.youtube.com/watch?v=kPa7bsKwL-c",
           "used": false,
-          "title": "Blur – Country House"
+          "title": "Lady Gaga, Bruno Mars - Die With A Smile (2025)"
         },
         {
           "points": 600,
-          "youtubeLink": "https://www.youtube.com/watch?v=V1YditZuhSY",
+          "youtubeLink": "https://www.youtube.com/watch?v=xpVfcZ0ZcFM",
           "used": false,
-          "title": "Shaggy – Boombastic"
+          "title": "Drake - God's Plan (2018)"
+        },
+        {
+          "points": 700,
+          "youtubeLink": "https://www.youtube.com/watch?v=U2waT9TxPU0",
+          "used": false,
+          "title": "Flo Rida - Low (feat. T-Pain) (2008)"
         }
       ]
     }
