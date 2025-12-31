@@ -1,0 +1,235 @@
+{
+  "teams": [
+    {
+      "name": "Team 1",
+      "score": 400
+    },
+    {
+      "name": "Team 2",
+      "score": 500
+    },
+    {
+      "name": "Team 3",
+      "score": 400
+    },
+    {
+      "name": "Team 4",
+      "score": 0
+    },
+    {
+      "name": "Team 5",
+      "score": 600
+    },
+    {
+      "name": "Team 6",
+      "score": 600
+    }
+  ],
+  "categories": [
+    {
+      "title": "Угадай по концовке",
+      "questions": [
+        {
+          "points": 100,
+          "youtubeLink": "https://www.youtube.com/watch?v=fJ9rUzIMcZQ",
+          "used": false,
+          "title": "Bohemian Rhapsody – Queen"
+        },
+        {
+          "points": 200,
+          "youtubeLink": "https://www.youtube.com/watch?v=xwtdhWltSIg",
+          "used": false,
+          "title": "Losing My Religion – R.E.M."
+        },
+        {
+          "points": 300,
+          "youtubeLink": "https://www.youtube.com/watch?v=1w7OgIMMRc4",
+          "used": false,
+          "title": "Sweet Child O' Mine – Guns N' Roses"
+        },
+        {
+          "points": 400,
+          "youtubeLink": "https://www.youtube.com/watch?v=wp43OdtAAkM",
+          "used": true,
+          "title": "Running Up That Hill – Kate Bush"
+        },
+        {
+          "points": 500,
+          "youtubeLink": "https://www.youtube.com/watch?v=DyDfgMOUjCI",
+          "used": false,
+          "title": "Bad Guy – Billie Eilish"
+        },
+        {
+          "points": 600,
+          "youtubeLink": "https://www.youtube.com/watch?v=0-EF60neguk",
+          "used": false,
+          "title": "Nothing Compares 2 U – Sinéad O’Connor"
+        }
+      ]
+    },
+    {
+      "title": "Песнь о Марии",
+      "questions": [
+        {
+          "points": 100,
+          "youtubeLink": "https://www.youtube.com/watch?v=E0LAs7X5ybE",
+          "used": false,
+          "title": "Maria – Blondie"
+        },
+        {
+          "points": 200,
+          "youtubeLink": "https://www.youtube.com/watch?v=2aYcbEfz66g",
+          "used": false,
+          "title": "Ave Maria – Celine Dion"
+        },
+        {
+          "points": 300,
+          "youtubeLink": "https://www.youtube.com/watch?v=U7Iw8NvDp3c",
+          "used": false,
+          "title": "Maria Magdalena – Sandra"
+        },
+        {
+          "points": 400,
+          "youtubeLink": "https://www.youtube.com/watch?v=vgTz3HTEFvE",
+          "used": false,
+          "title": "Мария – Король и Шут"
+        },
+        {
+          "points": 500,
+          "youtubeLink": "https://www.youtube.com/watch?v=Vc0N5i0CqJg",
+          "used": false,
+          "title": "Maria – Green Day"
+        },
+        {
+          "points": 600,
+          "youtubeLink": "https://www.youtube.com/watch?v=VWrhRBb-1Ig",
+          "used": true,
+          "title": "Mamma Maria – Ricchi e Poveri"
+        }
+      ]
+    },
+    {
+      "title": "Classics",
+      "questions": [
+        {
+          "points": 100,
+          "youtubeLink": "https://www.youtube.com/watch?v=3JWTaaS7LdU",
+          "used": false,
+          "title": "Whitney Houston – I Will Always Love You"
+        },
+        {
+          "points": 200,
+          "youtubeLink": "https://www.youtube.com/watch?v=uJLu37zv_5U",
+          "used": false,
+          "title": "Верасы – Завіруха"
+        },
+        {
+          "points": 300,
+          "youtubeLink": "https://www.youtube.com/watch?v=yqpN_xkLVxc",
+          "used": false,
+          "title": "Аукцыон – Дорога"
+        },
+        {
+          "points": 400,
+          "youtubeLink": "https://www.youtube.com/watch?v=v--IqqusnNQ",
+          "used": true,
+          "title": "David Bowie – Life on Mars?"
+        },
+        {
+          "points": 500,
+          "youtubeLink": "https://www.youtube.com/watch?v=Yam5uK6e-bQ",
+          "used": true,
+          "title": "The Cranberries – Dreams"
+        },
+        {
+          "points": 600,
+          "youtubeLink": "https://www.youtube.com/watch?v=VdQY7BusJNU",
+          "used": false,
+          "title": "Cyndi Lauper – Time After Time"
+        }
+      ]
+    },
+    {
+      "title": "Песня по клипу",
+      "questions": [
+        {
+          "points": 100,
+          "youtubeLink": "https://www.youtube.com/watch?v=VYOjWnS4cMY",
+          "used": true,
+          "title": "This Is America – Childish Gambino"
+        },
+        {
+          "points": 200,
+          "youtubeLink": "https://www.youtube.com/watch?v=F3hTW9e20dI",
+          "used": false,
+          "title": "Believe – Elton John"
+        },
+        {
+          "points": 300,
+          "youtubeLink": "https://www.youtube.com/watch?v=p2Rch6WvPJE",
+          "used": false,
+          "title": "Un-Break My Heart – Toni Braxton"
+        },
+        {
+          "points": 400,
+          "youtubeLink": "https://www.youtube.com/watch?v=bQAAoQTV5g0",
+          "used": true,
+          "title": "Госці – Крамбамбуля"
+        },
+        {
+          "points": 500,
+          "youtubeLink": "https://www.youtube.com/watch?v=vt1Pwfnh5pc",
+          "used": true,
+          "title": "Hurt – Johnny Cash"
+        },
+        {
+          "points": 600,
+          "youtubeLink": "https://www.youtube.com/watch?v=3mbBbFH9fAg",
+          "used": true,
+          "title": "Black Hole Sun – Soundgarden"
+        }
+      ]
+    },
+    {
+      "title": "Им тоже 30",
+      "questions": [
+        {
+          "points": 100,
+          "youtubeLink": "https://www.youtube.com/watch?v=1zSqiTLcYEs",
+          "used": false,
+          "title": "Калыханка"
+        },
+        {
+          "points": 200,
+          "youtubeLink": "https://www.youtube.com/watch?v=pAyKJAtDNCw",
+          "used": false,
+          "title": "Michael Jackson – You Are Not Alone"
+        },
+        {
+          "points": 300,
+          "youtubeLink": "https://www.youtube.com/watch?v=bR3zDcDgVZg",
+          "used": false,
+          "title": "Валерий Меладзе – Сэра"
+        },
+        {
+          "points": 400,
+          "youtubeLink": "https://www.youtube.com/watch?v=fPO76Jlnz6c",
+          "used": false,
+          "title": "Coolio feat. L.V. – Gangsta’s Paradise"
+        },
+        {
+          "points": 500,
+          "youtubeLink": "https://www.youtube.com/watch?v=wBqM2ytqHY4",
+          "used": false,
+          "title": "Blur – Country House"
+        },
+        {
+          "points": 600,
+          "youtubeLink": "https://www.youtube.com/watch?v=V1YditZuhSY",
+          "used": false,
+          "title": "Shaggy – Boombastic"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #0d2c54;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.game-board {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.board-row {
+  display: flex;
+  gap: 10px;
+}
+
+.board-cell {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+}
+
+.category-title {
+  background-color: #0077cc;
+  color: white;
+  padding: 15px;
+  font-weight: bold;
+  font-size: 2rem;
+}
+
+.question-cell {
+  background-color: #0077cc;
+  color: #ffcc00;
+  padding: 15px;
+  font-weight: bold;
+  font-size: 1.7rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.question-cell:hover {
+  background-color: #005fa3;
+}
+
+.question-cell.used {
+  background-color: #183a5f;
+  color: #7a7a7a;
+  cursor: default;
+}
+
+.totals-bar {
+  background-color: #0a1f38;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.teams-totals {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.team-total {
+  text-align: center;
+  padding: 15px;
+  margin: 10px;
+  background-color: #0077cc;
+  color: white;
+  border-radius: 8px;
+  min-width: 150px;
+}
+
+.team-name {
+  font-weight: bold;
+  font-size: 1.7rem;
+  margin-bottom: 5px;
+}
+
+.team-points {
+  font-size: 1.5rem;
+  color: #ffcc00;
+}
+
+.reset-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.reset-button {
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  color: #ffcc00;
+  border: 1px solid #ffcc00;
+  border-radius: 4px;
+  background: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.reset-button:hover {
+  color: white;
+  border-color: white;
+}
+
+/* Modal styles */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.modal-content {
+  background-color: #0d2c54;
+  margin: 5% auto;
+  padding: 20px;
+  border-radius: 8px;
+  width: 80%;
+  max-width: 600px;
+  color: white;
+  font-size: 1.8rem;
+}
+
+.close-btn {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.modal-header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding-top: 10px;
+}
+
+.modal-header h2 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.modal-header h3 {
+  color: #ffcc00;
+  font-size: 1.5rem;
+}
+
+.youtube-btn-container {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.youtube-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #00ffc87c;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: background-color 0.2s;
+}
+
+.youtube-btn:hover {
+  background-color: #00ffc87c;
+}
+
+.team-buttons {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.team-btn {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.team-btn:hover {
+  background-color: #005fa3;
+}
+
+.skip-btn {
+  background-color: #888;
+}
+
+.skip-btn:hover {
+  background-color: #666;
+}
+
+/* Media Queries for responsiveness */
+@media (max-width: 768px) {
+  .board-row {
+    flex-direction: column;
+  }
+  
+  .board-cell {
+    height: 60px;
+  }
+  
+  .question-cell {
+    font-size: 1.2rem;
+  }
+  
+  .team-buttons {
+    flex-direction: column;
+  }
+  
+  .team-btn {
+    margin: 5px 0;
+  }
+}
+
+.question-title {
+  font-style: italic;
+  color: #ffcc00;
+  display: block;
+  margin-top: 5px;
+}

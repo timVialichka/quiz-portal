@@ -1,0 +1,223 @@
+{
+  "teams": [
+    {
+      "name": "Team 1",
+      "score": 0
+    },
+    {
+      "name": "Team 2",
+      "score": 0
+    },
+    {
+      "name": "Team 3",
+      "score": 0
+    }
+  ],
+  "categories": [
+    {
+      "title": "Guess by ending",
+      "questions": [
+        {
+          "points": 100,
+          "youtubeLink": "https://www.youtube.com/watch?v=fJ9rUzIMcZQ",
+          "used": false,
+          "title": "Bohemian Rhapsody"
+        },
+        {
+          "points": 200,
+          "youtubeLink": "https://www.youtube.com/watch?v=xwtdhWltSIg",
+          "used": false,
+          "title": "Losing My Religion"
+        },
+        {
+          "points": 300,
+          "youtubeLink": "https://www.youtube.com/watch?v=1w7OgIMMRc4",
+          "used": false,
+          "title": "Sweet Child O' Mine"
+        },
+        {
+          "points": 400,
+          "youtubeLink": "https://www.youtube.com/watch?v=wp43OdtAAkM",
+          "used": false,
+          "title": "Running Up That Hill"
+        },
+        {
+          "points": 500,
+          "youtubeLink": "https://www.youtube.com/watch?v=DyDfgMOUjCI",
+          "used": false,
+          "title": "Bad Guy"
+        },
+        {
+          "points": 600,
+          "youtubeLink": "https://www.youtube.com/watch?v=0-EF60neguk",
+          "used": false,
+          "title": "Nothing Compares 2 U"
+        }
+      ]
+    },
+    {
+      "title": "Science",
+      "questions": [
+        {
+          "points": 100,
+          "youtubeLink": "https://www.youtube.com/watch?v=sci-question-1",
+          "used": false,
+          "title": "Basic Elements"
+        },
+        {
+          "points": 200,
+          "youtubeLink": "https://www.youtube.com/watch?v=sci-question-2",
+          "used": false,
+          "title": "Plant Biology"
+        },
+        {
+          "points": 300,
+          "youtubeLink": "https://www.youtube.com/watch?v=sci-question-3",
+          "used": false,
+          "title": "Newton's Laws"
+        },
+        {
+          "points": 400,
+          "youtubeLink": "https://www.youtube.com/watch?v=sci-question-4",
+          "used": false,
+          "title": "Chemical Reactions"
+        },
+        {
+          "points": 500,
+          "youtubeLink": "https://www.youtube.com/watch?v=sci-question-5",
+          "used": false,
+          "title": "Quantum Theory"
+        },
+        {
+          "points": 600,
+          "youtubeLink": "https://www.youtube.com/watch?v=sci-question-6",
+          "used": false,
+          "title": "Astrophysics"
+        }
+      ]
+    },
+    {
+      "title": "Geography",
+      "questions": [
+        {
+          "points": 100,
+          "youtubeLink": "https://www.youtube.com/watch?v=geo-question-1",
+          "used": false,
+          "title": "European Capitals"
+        },
+        {
+          "points": 200,
+          "youtubeLink": "https://www.youtube.com/watch?v=geo-question-2",
+          "used": false,
+          "title": "Major Rivers"
+        },
+        {
+          "points": 300,
+          "youtubeLink": "https://www.youtube.com/watch?v=geo-question-3",
+          "used": false,
+          "title": "Mountain Ranges"
+        },
+        {
+          "points": 400,
+          "youtubeLink": "https://www.youtube.com/watch?v=geo-question-4",
+          "used": false,
+          "title": "World Deserts"
+        },
+        {
+          "points": 500,
+          "youtubeLink": "https://www.youtube.com/watch?v=geo-question-5",
+          "used": false,
+          "title": "Island Nations"
+        },
+        {
+          "points": 600,
+          "youtubeLink": "https://www.youtube.com/watch?v=geo-question-6",
+          "used": false,
+          "title": "Ancient Civilizations"
+        }
+      ]
+    },
+    {
+      "title": "Sports",
+      "questions": [
+        {
+          "points": 100,
+          "youtubeLink": "https://www.youtube.com/watch?v=sports-question-1",
+          "used": false,
+          "title": "Olympic Games"
+        },
+        {
+          "points": 200,
+          "youtubeLink": "https://www.youtube.com/watch?v=sports-question-2",
+          "used": false,
+          "title": "World Cup"
+        },
+        {
+          "points": 300,
+          "youtubeLink": "https://www.youtube.com/watch?v=sports-question-3",
+          "used": false,
+          "title": "Tennis Majors"
+        },
+        {
+          "points": 400,
+          "youtubeLink": "https://www.youtube.com/watch?v=sports-question-4",
+          "used": false,
+          "title": "Boxing Champions"
+        },
+        {
+          "points": 500,
+          "youtubeLink": "https://www.youtube.com/watch?v=sports-question-5",
+          "used": false,
+          "title": "Basketball Legends"
+        },
+        {
+          "points": 600,
+          "youtubeLink": "https://www.youtube.com/watch?v=sports-question-6",
+          "used": false,
+          "title": "Motorsports"
+        }
+      ]
+    },
+    {
+      "title": "Literature",
+      "questions": [
+        {
+          "points": 100,
+          "youtubeLink": "https://www.youtube.com/watch?v=lit-question-1",
+          "used": false,
+          "title": "Classic Novels"
+        },
+        {
+          "points": 200,
+          "youtubeLink": "https://www.youtube.com/watch?v=lit-question-2",
+          "used": false,
+          "title": "Shakespeare"
+        },
+        {
+          "points": 300,
+          "youtubeLink": "https://www.youtube.com/watch?v=lit-question-3",
+          "used": false,
+          "title": "Poetry"
+        },
+        {
+          "points": 400,
+          "youtubeLink": "https://www.youtube.com/watch?v=lit-question-4",
+          "used": false,
+          "title": "Modern Authors"
+        },
+        {
+          "points": 500,
+          "youtubeLink": "https://www.youtube.com/watch?v=lit-question-5",
+          "used": false,
+          "title": "Literary Awards"
+        },
+        {
+          "points": 600,
+          "youtubeLink": "https://www.youtube.com/watch?v=lit-question-6",
+          "used": false,
+          "title": "Fantasy Series"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game Board</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="game-board" id="game-board">
+      <!-- Game board will be populated dynamically -->
+    </div>
+    
+    <div class="totals-bar">
+      <div class="teams-totals" id="teams-totals">
+        <!-- Team totals will be added dynamically -->
+      </div>
+    </div>
+    
+    <!-- Reset button -->
+    <div class="reset-container">
+      <button id="reset-button" class="reset-button">Reset Game</button>
+    </div>
+    
+    <!-- Redesigned Modal -->
+    <div id="question-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <div class="modal-header">
+          <h2 id="modal-category">Category Name</h2>
+          <h3 id="modal-points">Points: 0</h3>
+        </div>
+        
+        <div class="youtube-btn-container">
+          <button id="reveal-answer" class="youtube-btn">
+            Reveal Answer
+          </button>
+        </div>
+
+        <div class="youtube-btn-container">
+          <a id="youtube-link" href="#" target="_blank" class="youtube-btn">
+            Open Video
+          </a>
+        </div>
+        
+        <div id="team-buttons">
+          <!-- Team buttons will be added dynamically -->
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
