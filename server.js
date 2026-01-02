@@ -105,6 +105,39 @@ app.post('/api/reset-game', (req, res) => {
   }
 });
 
+// API endpoint to add points manually
+app.post('/api/add-points', (req, res) => {
+  try {
+    const { deltas } = req.body;
+
+    if (!Array.isArray(deltas)) {
+      return res.status(400).json({ error: 'Deltas must be an array' });
+    }
+
+    const dataPath = path.join(__dirname, dataFile);
+    const data = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
+
+    if (deltas.length !== data.teams.length) {
+      return res.status(400).json({ error: 'Delta count does not match teams' });
+    }
+
+    data.teams.forEach((team, index) => {
+      const value = Number(deltas[index]);
+      if (!Number.isFinite(value)) {
+        throw new Error('Invalid delta value');
+      }
+      team.score += value;
+    });
+
+    fs.writeFileSync(dataPath, JSON.stringify(data, null, 2));
+
+    res.json({ success: true, teams: data.teams, gameData: data });
+  } catch (err) {
+    console.error('Error adding manual points:', err);
+    res.status(500).json({ error: 'Failed to add manual points' });
+  }
+});
+
 app.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}`);
 });

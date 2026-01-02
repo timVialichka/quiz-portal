@@ -259,6 +259,83 @@ body {
   background-color: #888;
 }
 
+.manual-points-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.manual-points-button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  background-color: #ffcc00;
+  color: #0d2c54;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.manual-points-button:hover {
+  background-color: #f0c200;
+}
+
+.manual-modal-content {
+  max-width: 520px;
+}
+
+.manual-points-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.manual-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.manual-row label {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.manual-row input {
+  width: 120px;
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: 1px solid #1d4f88;
+  background-color: #0a1f38;
+  color: white;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.manual-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.manual-save-button {
+  padding: 10px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  background-color: #00ffc87c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.manual-save-button:hover {
+  background-color: #00ffc87c;
+}
+
 .skip-btn:hover {
   background-color: #666;
 }

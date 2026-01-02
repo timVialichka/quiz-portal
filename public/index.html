@@ -30,7 +30,7 @@
     <!-- Redesigned Modal -->
     <div id="question-modal" class="modal">
       <div class="modal-content">
-        <span class="close-btn">&times;</span>
+        <span class="close-btn" id="question-close">&times;</span>
         <div class="modal-header">
           <h2 id="modal-category">Category Name</h2>
           <h3 id="modal-points">Points: 0</h3>
@@ -50,6 +50,27 @@
         
         <div class="team-buttons" id="team-buttons">
           <!-- Team buttons will be added dynamically -->
+        </div>
+
+        <div class="manual-points-container">
+          <button id="manual-points-button" class="manual-points-button">
+            Manual Points
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="manual-points-modal" class="modal">
+      <div class="modal-content manual-modal-content">
+        <span class="close-btn" id="manual-close">&times;</span>
+        <div class="modal-header">
+          <h2>Manual Points Input</h2>
+        </div>
+        <div id="manual-points-inputs" class="manual-points-inputs">
+          <!-- Manual inputs will be added dynamically -->
+        </div>
+        <div class="manual-actions">
+          <button id="manual-points-save" class="manual-save-button">Save</button>
         </div>
       </div>
     </div>

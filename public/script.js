@@ -7,20 +7,32 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   const modal = document.getElementById('question-modal');
-  const closeBtn = document.querySelector('.close-btn');
+  const manualModal = document.getElementById('manual-points-modal');
+  const closeBtn = document.getElementById('question-close');
+  const manualCloseBtn = document.getElementById('manual-close');
   const resetButton = document.getElementById('reset-button');
   const totalsBar = document.querySelector('.totals-bar');
   const toggleResultsButton = document.getElementById('toggle-results');
+  const manualPointsButton = document.getElementById('manual-points-button');
+  const manualInputsContainer = document.getElementById('manual-points-inputs');
+  const manualSaveButton = document.getElementById('manual-points-save');
   
   // Close modal when clicking on X
   closeBtn.addEventListener('click', () => {
     modal.style.display = 'none';
+  });
+
+  manualCloseBtn.addEventListener('click', () => {
+    manualModal.style.display = 'none';
   });
   
   // Close modal when clicking outside of it
   window.addEventListener('click', (event) => {
     if (event.target === modal) {
       modal.style.display = 'none';
+    }
+    if (event.target === manualModal) {
+      manualModal.style.display = 'none';
     }
   });
   
@@ -35,6 +47,10 @@ document.addEventListener('DOMContentLoaded', () => {
   toggleResultsButton.addEventListener('click', () => {
     const isVisible = totalsBar.classList.toggle('is-visible');
     toggleResultsButton.textContent = isVisible ? 'Hide Results' : 'Show Results';
+  });
+
+  manualPointsButton.addEventListener('click', () => {
+    openManualPointsModal();
   });
 
   // Fetch game data from the API
@@ -186,6 +202,37 @@ document.addEventListener('DOMContentLoaded', () => {
     modal.style.display = 'block';
   }
 
+  function openManualPointsModal() {
+    if (!gameData) {
+      return;
+    }
+
+    manualInputsContainer.innerHTML = '';
+
+    gameData.teams.forEach((team, index) => {
+      const row = document.createElement('div');
+      row.className = 'manual-row';
+
+      const label = document.createElement('label');
+      label.setAttribute('for', `manual-score-${index}`);
+      label.textContent = team.name;
+
+      const input = document.createElement('input');
+      input.type = 'number';
+      input.id = `manual-score-${index}`;
+      input.value = '';
+      input.dataset.teamIndex = index;
+      input.step = '1';
+      input.inputMode = 'numeric';
+
+      row.appendChild(label);
+      row.appendChild(input);
+      manualInputsContainer.appendChild(row);
+    });
+
+    manualModal.style.display = 'block';
+  }
+
   function markQuestionAsUsed(categoryIndex, questionIndex) {
     // Mark question as used using API
     fetch('/api/mark-question-used', {
@@ -276,4 +323,48 @@ document.addEventListener('DOMContentLoaded', () => {
       teamsContainer.appendChild(teamTotal);
     });
   }
+
+  manualSaveButton.addEventListener('click', () => {
+    const deltas = [];
+    const inputs = manualInputsContainer.querySelectorAll('input[data-team-index]');
+    let hasInvalid = false;
+
+    inputs.forEach((input) => {
+      const rawValue = input.value.trim();
+      if (rawValue === '') {
+        deltas.push(0);
+        return;
+      }
+      const score = Number.parseInt(rawValue, 10);
+      if (Number.isNaN(score)) {
+        hasInvalid = true;
+        return;
+      }
+      deltas.push(score);
+    });
+
+    if (hasInvalid) {
+      alert('Please enter valid numbers for all teams.');
+      return;
+    }
+
+    fetch('/api/add-points', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ deltas })
+    })
+    .then(response => response.json())
+    .then(data => {
+      if (data.success) {
+        updateTeamTotals(data.teams);
+        gameData = data.gameData;
+        manualModal.style.display = 'none';
+      } else {
+        console.error('Error saving manual points:', data.error);
+      }
+    })
+    .catch(error => {
+      console.error('Error saving manual points:', error);
+    });
+  });
 });
