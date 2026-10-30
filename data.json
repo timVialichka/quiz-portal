@@ -54,6 +54,47 @@
           "title": "Ганнибал Лектер, Молчание ягнят (1991)"
         }
       ]
+    },
+    {
+      "title": "Фильмы с кровопийцами",
+      "questions": [
+        {
+          "points": 100,
+          "youtubeLink": "https://www.youtube.com/watch?v=PQNLfo-SOR4",
+          "used": false,
+          "title": "Сумерки. Рассвет"
+        },
+        {
+          "points": 200,
+          "youtubeLink": "https://www.youtube.com/watch?v=cgQMmn-zK54",
+          "used": false,
+          "title": "Ночной дозор"
+        },
+        {
+          "points": 300,
+          "youtubeLink": "https://www.youtube.com/watch?v=PBNlBFqPE4Y",
+          "used": false,
+          "title": "Реальные упыри (What we do in the shadows)"
+        },
+        {
+          "points": 400,
+          "youtubeLink": "https://www.youtube.com/watch?v=QPSBeM1Rwa4",
+          "used": false,
+          "title": "Выживут только любовники (Only lovers left alive)"
+        },
+        {
+          "points": 500,
+          "youtubeLink": "https://www.youtube.com/watch?v=_cFmWttYBoU",
+          "used": false,
+          "title": "Носферату, симфония ужаса"
+        },
+        {
+          "points": 600,
+          "youtubeLink": "https://www.youtube.com/watch?v=W527bf_qpqM",
+          "used": false,
+          "title": "Бал вампиров"
+        }
+      ]
     }
   ]
 }
