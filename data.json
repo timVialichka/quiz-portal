@@ -2,197 +2,56 @@
   "teams": [
     {
       "name": "Team 1",
-      "score": 0
+      "score": 400
     },
     {
       "name": "Team 2",
-      "score": 0
+      "score": 500
     },
     {
       "name": "Team 3",
-      "score": 0
-    },
-    {
-      "name": "Team 4",
-      "score": 0
-    },
-    {
-      "name": "Team 5",
-      "score": 0
-    },
-    {
-      "name": "Team 6",
-      "score": 0
+      "score": 100
     }
   ],
   "categories": [
     {
-      "title": "Песня из фильма",
+      "title": "Villains",
       "questions": [
         {
           "points": 100,
           "youtubeLink": "",
-          "used": false,
-          "title": "Do The Hippogriff"
+          "used": true,
+          "title": "Фредди Крюгер, Кошмар на улице Вязов (1984)"
         },
         {
           "points": 200,
           "youtubeLink": "",
           "used": false,
-          "title": "The Weather Girls (Geri Halliwell) - It's Raining Men"
+          "title": "Демогоргон, Очень странные дела (сериал, 2016)"
         },
         {
           "points": 300,
           "youtubeLink": "",
           "used": false,
-          "title": "Moon river - Frank Sinatra"
+          "title": "Эдвард Руки-ножницы (1990)"
         },
         {
           "points": 400,
           "youtubeLink": "",
-          "used": false,
-          "title": "I say a little prayer - Aretha Franklin"
+          "used": true,
+          "title": "Близнецы Грейди, Сияние (1980)"
         },
         {
           "points": 500,
           "youtubeLink": "",
-          "used": false,
-          "title": "Ain't no sunshine - Bill Withers"
+          "used": true,
+          "title": "Битлджус (1988)"
         },
         {
           "points": 600,
           "youtubeLink": "",
           "used": false,
-          "title": "Jump (For my love) - The Pointer Sisters"
-        }
-      ]
-    },
-    {
-      "title": "Новогоднее",
-      "questions": [
-        {
-          "points": 100,
-          "youtubeLink": "https://www.youtube.com/watch?v=BFNqBHUSzus",
-          "used": false,
-          "title": "Снег идёт — Глюк’oZa"
-        },
-        {
-          "points": 200,
-          "youtubeLink": "https://www.youtube.com/watch?v=JSstQVEy8M4",
-          "used": false,
-          "title": "Каляда — Песнярбы"
-        },
-        {
-          "points": 300,
-          "youtubeLink": "https://www.youtube.com/watch?v=TFsZy9t-qDc",
-          "used": false,
-          "title": "Rockin' Around the Christmas Tree — Brenda Lee"
-        },
-        {
-          "points": 400,
-          "youtubeLink": "https://www.youtube.com/watch?v=7vvN3ISmbfM",
-          "used": false,
-          "title": "Новогодняя — Дискотека Авария"
-        },
-        {
-          "points": 500,
-          "youtubeLink": "https://www.youtube.com/watch?v=yN4Uu0OlmTg",
-          "used": false,
-          "title": "Happy Xmas (War Is Over) — John Lennon & Yoko Ono"
-        },
-        {
-          "points": 600,
-          "youtubeLink": "https://www.youtube.com/watch?v=94Ye-3C1FC8",
-          "used": false,
-          "title": "Wonderful Christmastime — Paul McCartney"
-        }
-      ]
-    },
-    {
-      "title": "Песня по клипу",
-      "questions": [
-        {
-          "points": 100,
-          "youtubeLink": "https://www.youtube.com/watch?v=My2FRPA3Gf8",
-          "used": false,
-          "title": "Miley Cyrus - Wrecking Ball"
-        },
-        {
-          "points": 200,
-          "youtubeLink": "https://www.youtube.com/watch?v=djV11Xbc914",
-          "used": false,
-          "title": "a-ha - Take On Me"
-        },
-        {
-          "points": 300,
-          "youtubeLink": "https://www.youtube.com/watch?v=sOnqjkJTMaA",
-          "used": false,
-          "title": "Michael Jackson - Thriller"
-        },
-        {
-          "points": 400,
-          "youtubeLink": "https://www.youtube.com/watch?v=vBynw9Isr28",
-          "used": false,
-          "title": "Lady Gaga - Abracadabra"
-        },
-        {
-          "points": 500,
-          "youtubeLink": "https://www.youtube.com/watch?v=qObzgUfCl28",
-          "used": false,
-          "title": "Kaiser Chiefs - Ruby"
-        },
-        {
-          "points": 600,
-          "youtubeLink": "https://www.youtube.com/watch?v=ghb6eDopW8I",
-          "used": false,
-          "title": "Of Monsters and Men - Little Talks"
-        }
-      ]
-    },
-    {
-      "title": "Billboard Year-End",
-      "questions": [
-        {
-          "points": 100,
-          "youtubeLink": "https://www.youtube.com/watch?v=nZXRV4MezEw",
-          "used": false,
-          "title": "Cher - Believe (1999)"
-        },
-        {
-          "points": 200,
-          "youtubeLink": "https://www.youtube.com/watch?v=2EwViQxSJJQ",
-          "used": false,
-          "title": "Beyoncé - Irreplaceable (2007)"
-        },
-        {
-          "points": 300,
-          "youtubeLink": "https://www.youtube.com/watch?v=6Cs3Pvmmv0E",
-          "used": false,
-          "title": "George Michael - Faith (1988)"
-        },
-        {
-          "points": 400,
-          "youtubeLink": "https://www.youtube.com/watch?v=StKVS0eI85I",
-          "used": false,
-          "title": "Blondie - Call me (1980)"
-        },
-        {
-          "points": 500,
-          "youtubeLink": "https://www.youtube.com/watch?v=kPa7bsKwL-c",
-          "used": false,
-          "title": "Lady Gaga, Bruno Mars - Die With A Smile (2025)"
-        },
-        {
-          "points": 600,
-          "youtubeLink": "https://www.youtube.com/watch?v=xpVfcZ0ZcFM",
-          "used": false,
-          "title": "Drake - God's Plan (2018)"
-        },
-        {
-          "points": 700,
-          "youtubeLink": "https://www.youtube.com/watch?v=U2waT9TxPU0",
-          "used": false,
-          "title": "Flo Rida - Low (feat. T-Pain) (2008)"
+          "title": "Ганнибал Лектер, Молчание ягнят (1991)"
         }
       ]
     }
