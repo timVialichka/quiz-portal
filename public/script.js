@@ -159,7 +159,9 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // Update YouTube link
     const answerBtn = document.getElementById('youtube-link');
-    answerBtn.href = youtubeLink;
+    const hasYoutubeLink = Boolean(youtubeLink && youtubeLink.trim());
+    answerBtn.href = hasYoutubeLink ? youtubeLink : '#';
+    answerBtn.parentElement.style.display = hasYoutubeLink ? '' : 'none';
     
     // Set current question details
     currentQuestion = {
