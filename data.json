@@ -95,6 +95,47 @@
           "title": "Бал вампиров"
         }
       ]
+    },
+    {
+      "title": "Devil’s Playlist",
+      "questions": [
+        {
+          "points": 100,
+          "youtubeLink": "https://www.youtube.com/watch?v=V_8yP2lPhXI",
+          "used": false,
+          "title": "LOBODA — К чёрту любовь"
+        },
+        {
+          "points": 200,
+          "youtubeLink": "https://www.youtube.com/watch?v=SM8PU-mTSaI",
+          "used": false,
+          "title": "Florence + The Machine — Seven Devils"
+        },
+        {
+          "points": 300,
+          "youtubeLink": "https://www.youtube.com/watch?v=OET8SVAGELA",
+          "used": false,
+          "title": "Gil Scott-Heron — Me and the Devil"
+        },
+        {
+          "points": 400,
+          "youtubeLink": "https://www.youtube.com/watch?v=Jwtyn-L-2gQ",
+          "used": false,
+          "title": "The Rolling Stones — Sympathy for the Devil"
+        },
+        {
+          "points": 500,
+          "youtubeLink": "https://www.youtube.com/watch?v=0Yx-E-xG4kU",
+          "used": false,
+          "title": "Madonna — Devil Pray"
+        },
+        {
+          "points": 600,
+          "youtubeLink": "https://www.youtube.com/watch?v=fZNiHN6CRxQ",
+          "used": false,
+          "title": "Stereophonics — Devil"
+        }
+      ]
     }
   ]
 }
