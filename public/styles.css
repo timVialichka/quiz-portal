@@ -209,6 +209,14 @@ body {
   font-size: 1.5rem;
 }
 
+.modal-question {
+  color: white;
+  font-size: 1.3rem;
+  line-height: 1.4;
+  margin-top: 20px;
+  white-space: pre-line;
+}
+
 .youtube-btn-container {
   display: flex;
   justify-content: center;

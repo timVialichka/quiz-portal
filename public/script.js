@@ -125,7 +125,8 @@ document.addEventListener('DOMContentLoaded', () => {
               j, 
               i,
               data.categories[j].title,
-              question.title
+              question.title,
+              question.question
             );
           }
         });
@@ -137,11 +138,17 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  function openQuestionModal(youtubeLink, points, categoryIndex, questionIndex, categoryName, title) {
+  function openQuestionModal(youtubeLink, points, categoryIndex, questionIndex, categoryName, title, questionText) {
     // Update modal header with category and points
     document.getElementById('modal-category').textContent = categoryName;
     document.getElementById('modal-points').textContent = `Points: ${points}`;
-    
+
+    // Display question text if available
+    const questionElement = document.getElementById('modal-question');
+    const hasQuestionText = Boolean(questionText && questionText.trim());
+    questionElement.textContent = hasQuestionText ? questionText : '';
+    questionElement.style.display = hasQuestionText ? '' : 'none';
+
     // Display title if available
     // const headerElement = document.getElementById('modal-category');
     // if (title) {
